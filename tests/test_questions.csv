@@ -1,0 +1,16 @@
+question,expected_source,retrieved_source,correct
+"What is the leave policy?","Policy.pdf, page 6","",
+"How is attendance calculated?","Handbook.pdf, page 11","",
+"Who is the company CEO?","Not available","",
+"What is the notice period for resignation?","",""
+"What are the working hours?","",""
+"Is remote work allowed?","",""
+"What is the reimbursement process for travel expenses?","",""
+"How many casual leaves are employees entitled to?","",""
+"What is the probation period for new employees?","",""
+"What is the process for filing a complaint?","",""
+"What benefits are offered to employees?","",""
+"What is the dress code policy?","",""
+"How is performance reviewed?","",""
+"What is the policy on overtime pay?","",""
+"Who should I contact for IT support?","",""
